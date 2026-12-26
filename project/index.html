@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="A field guide to AI safety across food systems, with a curated incident and hazard repository."
+    />
+    <meta name="theme-color" content="#183c2f" />
+    <title>Food Systems AI Safety — Field Guide & Incident Repository</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%23183c2f'/%3E%3Ctext x='32' y='39' text-anchor='middle' font-family='Arial' font-size='23' font-weight='700' fill='%23c8ea62'%3EFS%3C/text%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Food Systems AI Safety home">
+        <span class="brand-mark" aria-hidden="true">FS</span>
+        <span>Food Systems<br /><strong>AI Safety</strong></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        Menu
+      </button>
+      <nav id="site-nav" aria-label="Primary navigation">
+        <a href="#learn">Learn</a>
+        <a href="#risk-atlas">Risk atlas</a>
+        <a href="#incidents">Repository</a>
+        <a href="#playbook">Playbook</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="top">
+        <div class="hero-copy">
+          <p class="eyebrow">An open field guide · Evidence updated December 2026</p>
+          <h1>When algorithms enter the food chain, <em>safety has to travel with them.</em></h1>
+          <p class="hero-intro">
+            Explore how AI can fail, be misused, or amplify existing vulnerabilities—from crop
+            advice and cold storage to food access and the consumer plate.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#incidents">Explore the evidence</a>
+            <a class="button button-quiet" href="#learn">Start with the basics <span aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+
+        <aside class="signal-card" aria-label="Repository snapshot">
+          <div class="signal-card-top">
+            <span>Repository signal</span>
+            <span class="pulse"><i></i> Live dataset</span>
+          </div>
+          <p class="signal-number" id="hero-count">33</p>
+          <p class="signal-label">in-scope AI records shown by default</p>
+          <div class="mini-chain" aria-label="Food system stages represented">
+            <span>Field</span><i></i><span>Factory</span><i></i><span>Freight</span><i></i><span>Plate</span>
+          </div>
+          <p class="signal-note">
+            The full reviewed dataset also retains 29 contextual cyber or unconfirmed cases under a
+            separate filter. They are never blended into the AI count.
+          </p>
+        </aside>
+      </section>
+
+      <section class="chain-strip" aria-label="Food system pathway">
+        <p>Follow risk through the system</p>
+        <ol>
+          <li><span>01</span> Inputs &amp; farm</li>
+          <li><span>02</span> Processing</li>
+          <li><span>03</span> Distribution</li>
+          <li><span>04</span> Retail</li>
+          <li><span>05</span> Consumption</li>
+          <li><span>06</span> Waste &amp; recovery</li>
+        </ol>
+      </section>
+
+      <section class="section learn-section" id="learn">
+        <div class="section-heading">
+          <p class="eyebrow">01 · Shared language</p>
+          <h2>What do we mean by AI safety?</h2>
+          <p>
+            A practical definition, assembled from three widely used institutional frameworks and
+            adapted to the realities of food systems.
+          </p>
+        </div>
+
+        <div class="definition-panel">
+          <div>
+            <p class="overline">Our working definition</p>
+            <blockquote>
+              AI safety in food systems means preventing AI from causing or amplifying harm to
+              people, livelihoods, food access, animals, infrastructure, and the environment—across
+              the full AI lifecycle and the full food chain.
+            </blockquote>
+          </div>
+          <p class="definition-note">
+            This is a synthesis, not a quotation. It treats safety as a socio-technical challenge:
+            models, data, interfaces, operators, organizations, and supply-chain dependencies all
+            matter.
+          </p>
+        </div>
+
+        <div class="framework-grid">
+          <article class="framework-card">
+            <div class="framework-meta"><span>OECD.AI</span><span>Scope</span></div>
+            <h3>What counts as AI—and as an incident?</h3>
+            <p>
+              AI systems infer how to produce predictions, content, recommendations, or decisions
+              that influence physical or virtual environments. Actual harm is an
+              <strong>incident</strong>; credible potential harm is a <strong>hazard</strong>.
+            </p>
+            <a href="https://oecd.ai/en/incidents-methodology" target="_blank" rel="noreferrer">Read the methodology ↗</a>
+          </article>
+
+          <article class="framework-card">
+            <div class="framework-meta"><span>NIST AI RMF</span><span>Quality</span></div>
+            <h3>What trustworthy AI should demonstrate</h3>
+            <p>
+              Validity, reliability, safety, security, resilience, accountability, transparency,
+              explainability, privacy, and fairness. The qualities interact and can involve real
+              trade-offs.
+            </p>
+            <a href="https://www.nist.gov/itl/ai-risk-management-framework" target="_blank" rel="noreferrer">Explore the AI RMF ↗</a>
+          </article>
+
+          <article class="framework-card">
+            <div class="framework-meta"><span>MIT AI Risk Repository</span><span>Taxonomy</span></div>
+            <h3>How harms can be organized</h3>
+            <p>
+              Seven risk domains connect technical failures with privacy, misinformation, misuse,
+              human interaction, discrimination, and wider social or environmental impacts.
+            </p>
+            <a href="https://airisk.mit.edu/risks" target="_blank" rel="noreferrer">View the risk repository ↗</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="section risk-section" id="risk-atlas">
+        <div class="section-heading heading-split">
+          <div>
+            <p class="eyebrow">02 · Risk atlas</p>
+            <h2>Seven domains, translated for food systems</h2>
+          </div>
+          <p>
+            Based on the MIT AI Risk Repository domain taxonomy. Select a domain to reveal its
+            food-system expression and jump to matching evidence.
+          </p>
+        </div>
+
+        <div class="risk-atlas-layout">
+          <div class="risk-list" role="tablist" aria-label="AI risk domains">
+            <button class="risk-tab is-active" role="tab" aria-selected="true" data-risk="safety">
+              <span>01</span><strong>System safety &amp; limitations</strong><i>Model failures in real conditions</i>
+            </button>
+            <button class="risk-tab" role="tab" aria-selected="false" data-risk="misinformation">
+              <span>02</span><strong>Misinformation</strong><i>Confident but unsafe guidance</i>
+            </button>
+            <button class="risk-tab" role="tab" aria-selected="false" data-risk="security">
+              <span>03</span><strong>Privacy &amp; security</strong><i>Exposed data and attack surfaces</i>
+            </button>
+            <button class="risk-tab" role="tab" aria-selected="false" data-risk="misuse">
+              <span>04</span><strong>Malicious use</strong><i>AI-assisted fraud or disruption</i>
+            </button>
+            <button class="risk-tab" role="tab" aria-selected="false" data-risk="interaction">
+              <span>05</span><strong>Human–AI interaction</strong><i>Overreliance and weak oversight</i>
+            </button>
+            <button class="risk-tab" role="tab" aria-selected="false" data-risk="equity">
+              <span>06</span><strong>Discrimination &amp; toxicity</strong><i>Unequal errors and access</i>
+            </button>
+            <button class="risk-tab" role="tab" aria-selected="false" data-risk="systemic">
+              <span>07</span><strong>Socioeconomic &amp; environmental</strong><i>Concentrated, cascading impacts</i>
+            </button>
+          </div>
+
+          <div class="risk-detail" id="risk-detail" role="tabpanel" tabindex="0">
+            <p class="overline" id="risk-kicker">System safety &amp; limitations</p>
+            <h3 id="risk-title">A correct-looking answer can still ruin a crop.</h3>
+            <p id="risk-description">
+              Models trained on broad data may miss crop variety, growth stage, weather, local
+              regulation, or equipment constraints. In food systems, a small error can quickly
+              become biological, physical, and economic harm.
+            </p>
+            <div class="risk-example">
+              <span>Watch for</span>
+              <p id="risk-watch">Out-of-distribution conditions · missing confidence bounds · no safe fallback</p>
+            </div>
+            <button class="text-button" id="view-risk-evidence" type="button">See matching evidence →</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="section repository-section" id="incidents">
+        <div class="section-heading heading-split repository-heading">
+          <div>
+            <p class="eyebrow">03 · Evidence repository</p>
+            <h2>Trace what happened—and what it teaches</h2>
+          </div>
+          <p>
+            Cyber incidents without verified AI involvement are kept as
+            <strong>digital precursors</strong>, not relabeled as AI incidents.
+          </p>
+        </div>
+
+        <div class="evidence-legend" aria-label="Evidence labels">
+          <span><i class="dot dot-incident"></i><strong>Reported AI incident</strong> — harm occurred</span>
+          <span><i class="dot dot-hazard"></i><strong>AI hazard / test</strong> — potential harm demonstrated</span>
+          <span><i class="dot dot-indirect"></i><strong>Indirect / unproven</strong> — AI role or causation is contested</span>
+          <span><i class="dot dot-precursor"></i><strong>Digital precursor</strong> — no verified AI role</span>
+        </div>
+
+        <div class="filter-panel">
+          <label class="search-field">
+            <span>Search the repository</span>
+            <input id="search-input" type="search" placeholder="Try “pesticide”, “retail”, or “ransomware”" />
+          </label>
+          <label>
+            <span>Evidence type</span>
+            <select id="type-filter">
+              <option value="ai">AI-related evidence (default)</option>
+              <option value="all">All published evidence</option>
+              <option value="incident">Reported AI incidents</option>
+              <option value="hazard">AI hazards / tests</option>
+              <option value="indirect">Indirect / unproven</option>
+              <option value="precursor">Digital precursors</option>
+            </select>
+          </label>
+          <label>
+            <span>Food-system stage</span>
+            <select id="stage-filter">
+              <option value="all">All stages</option>
+              <option value="Inputs & farm">Inputs &amp; farm</option>
+              <option value="Farm advice">Farm advice</option>
+              <option value="Farm machinery">Farm machinery</option>
+              <option value="Primary production">Primary production</option>
+              <option value="Storage & postharvest">Storage &amp; postharvest</option>
+              <option value="Processing">Processing</option>
+              <option value="Distribution">Distribution</option>
+              <option value="Retail & consumption">Retail &amp; consumption</option>
+              <option value="Finance & public agencies">Finance &amp; public agencies</option>
+              <option value="Enabling infrastructure">Enabling infrastructure</option>
+            </select>
+          </label>
+          <label>
+            <span>Risk domain</span>
+            <select id="risk-filter">
+              <option value="all">All risk domains</option>
+              <option value="safety">System safety</option>
+              <option value="misinformation">Misinformation</option>
+              <option value="security">Privacy &amp; security</option>
+              <option value="misuse">Malicious use</option>
+              <option value="interaction">Human–AI interaction</option>
+              <option value="equity">Discrimination &amp; toxicity</option>
+              <option value="systemic">Socioeconomic &amp; environmental</option>
+            </select>
+          </label>
+          <button class="clear-button" id="clear-filters" type="button">Clear filters</button>
+        </div>
+
+        <div class="results-bar">
+          <p id="results-count" aria-live="polite">Showing 33 records</p>
+          <label>
+            <span class="sr-only">Sort records</span>
+            <select id="sort-select">
+              <option value="newest">Newest first</option>
+              <option value="oldest">Oldest first</option>
+              <option value="severity">Highest severity</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="incident-grid" id="incident-grid"></div>
+        <div class="empty-state" id="empty-state" hidden>
+          <p>No records match this combination.</p>
+          <button type="button" id="empty-clear">Reset the filters</button>
+        </div>
+      </section>
+
+      <section class="section playbook-section" id="playbook">
+        <div class="section-heading heading-split">
+          <div>
+            <p class="eyebrow">04 · Action</p>
+            <h2>A practical safety playbook</h2>
+          </div>
+          <p>
+            Adapted from NIST’s Govern–Map–Measure–Manage functions and the MIT mitigation
+            repository. Start before procurement, not after an incident.
+          </p>
+        </div>
+
+        <ol class="playbook-grid">
+          <li>
+            <span>01 / Govern</span>
+            <h3>Name the accountable human.</h3>
+            <p>Define decision rights, vendor duties, incident thresholds, and who can pause the system.</p>
+            <ul><li>Document intended use</li><li>Assign escalation ownership</li><li>Protect whistleblowing</li></ul>
+          </li>
+          <li>
+            <span>02 / Map</span>
+            <h3>Model the whole food-system context.</h3>
+            <p>Trace users, non-users, data gaps, physical dependencies, and downstream effects.</p>
+            <ul><li>Include seasonal edge cases</li><li>Map supply-chain coupling</li><li>Ask who is excluded</li></ul>
+          </li>
+          <li>
+            <span>03 / Measure</span>
+            <h3>Test the failures that matter.</h3>
+            <p>Evaluate locally, under stress, and by subgroup—not only on average benchmark accuracy.</p>
+            <ul><li>Red-team unsafe advice</li><li>Run field and fallback drills</li><li>Monitor drift and overrides</li></ul>
+          </li>
+          <li>
+            <span>04 / Manage</span>
+            <h3>Limit blast radius and learn.</h3>
+            <p>Use staged deployment, reversible automation, manual modes, and transparent reporting.</p>
+            <ul><li>Cap autonomous actions</li><li>Keep offline alternatives</li><li>Share incident lessons</li></ul>
+          </li>
+        </ol>
+      </section>
+
+      <section class="section method-section" id="method">
+        <div class="method-card">
+          <div>
+            <p class="eyebrow">Repository method</p>
+            <h2>Evidence first. Uncertainty visible.</h2>
+          </div>
+          <div class="method-copy">
+            <p>
+              Records are screened for food-system relevance, AI involvement, realized or potential
+              harm, source quality, and duplicates. Each entry preserves an evidence label and a
+              short uncertainty note.
+            </p>
+            <p>
+              Inclusion does not prove legal liability or causation. OECD.AI monitor summaries may
+              use AI-assisted classification and should not be treated as official OECD views.
+              Digital precursors are included only to illuminate vulnerabilities that future
+              AI-enabled attacks or automation could amplify.
+            </p>
+            <a href="README.md">Read the data and contribution guide →</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="footer-brand">
+        <span class="brand-mark" aria-hidden="true">FS</span>
+        <p><strong>Food Systems AI Safety</strong><br />An open educational prototype.</p>
+      </div>
+      <div class="footer-links">
+        <p>Core references</p>
+        <a href="https://www.nist.gov/itl/ai-risk-management-framework" target="_blank" rel="noreferrer">NIST AI RMF</a>
+        <a href="https://airisk.mit.edu/risks" target="_blank" rel="noreferrer">MIT AI Risk Repository</a>
+        <a href="https://oecd.ai/en/incidents-methodology" target="_blank" rel="noreferrer">OECD.AI AIM</a>
+        <a href="https://science.food.gov.uk/article/123638-use-of-ai-in-the-uk-food-system" target="_blank" rel="noreferrer">UK Food Standards Agency</a>
+      </div>
+      <p class="footer-note">Built for learning, research, and safer decisions—not as legal or operational advice.</p>
+    </footer>
+
+    <dialog id="incident-dialog" aria-labelledby="dialog-title">
+      <button class="dialog-close" type="button" aria-label="Close incident details">×</button>
+      <div id="dialog-content"></div>
+    </dialog>
+
+    <script src="incidents.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
